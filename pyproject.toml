@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhir-lite"
+version = "0.1.0"
+description = "Zero-dependency CLI to validate, inspect and de-identify HL7 FHIR JSON resources and Bundles"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["fhir", "hl7", "healthcare", "validation", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.scripts]
+fhir-lite = "fhir_lite.cli:main"
+
+[tool.setuptools]
+packages = ["fhir_lite"]

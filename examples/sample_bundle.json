@@ -1,0 +1,107 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:synthetic:mrn",
+            "value": "SYN-1001"
+          }
+        ],
+        "name": [
+          {
+            "family": "Synthetic1",
+            "given": [
+              "Demo"
+            ]
+          }
+        ],
+        "gender": "other",
+        "birthDate": "1954-01-24"
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-1-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-1-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "effectiveDateTime": "2026-01-15T09:30:00+08:00",
+        "valueQuantity": {
+          "value": 68.8,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-1-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-1-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "effectiveDateTime": "2026-01-15T09:30:00+08:00",
+        "valueQuantity": {
+          "value": 107.3,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/obs-1-3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-1-3",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "effectiveDateTime": "2026-01-15T09:30:00+08:00",
+        "valueQuantity": {
+          "value": 38.2,
+          "unit": "Cel",
+          "system": "http://unitsofmeasure.org"
+        }
+      }
+    }
+  ]
+}
